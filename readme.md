@@ -70,4 +70,7 @@ kaynakca.php - Yararlanılan kaynaklar
 
 db.php - Veritabanı bağlantı dosyası
 
+
 style.css - Tasarım dosyası
+
+-**Buğsenur Gençer**
